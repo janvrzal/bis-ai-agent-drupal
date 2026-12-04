@@ -1,0 +1,16 @@
+# Do gitu jde jen sada pro agenta. Vše ostatní (materiály předmětu, logy,
+# zálohy konfigurace, osobní údaje) zůstává jen lokálně.
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/CLAUDE.local.md.example
+!/kontrola.sh
+!/lokalni.env.example
+!/sablony/
+!/.claude/
+/.claude/*
+!/.claude/settings.json
+!/.claude/commands/
+!/.claude/hooks/
+.DS_Store

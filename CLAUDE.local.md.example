@@ -1,0 +1,4 @@
+# Můj server (zkopíruj na CLAUDE.local.md a vyplň, necommituje se)
+
+- SSH alias: **`bisXXX`** (`<alias>` v CLAUDE.md a příkazech), uživatel `<login>`, host `bisXXX.vse.cz`.
+- Poznámky ke konkrétnímu serveru (port SSH, specifika aplikace…).
