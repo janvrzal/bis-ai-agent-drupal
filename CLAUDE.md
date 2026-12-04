@@ -17,6 +17,9 @@ povinnou přílohou k závěrečnému protokolu, takže dokumentace je stejně d
   uživateli, ale sám ho nemaž bez pokynu.
 - SSH spojení je sdílené (ControlMaster), takže opakované `ssh <alias> …` je rychlé. Delší
   sekvence posílej jedním voláním (`ssh <alias> 'sudo bash -s' <<'EOF' … EOF`).
+- Na serveru se vlastní hostname překládá přes `/etc/hosts` na 127.0.1.1. Omezení podle IP (např. `/lam`
+  jen z 146.102.0.0/16) proto ze serveru testuj s veřejnou IP jako zdrojem:
+  `curl --resolve <hostname>:443:<veřejná IP> https://<hostname>/…`, jinak dostaneš falešné 403.
 - Kontrola stavu: `./kontrola.sh` (jen čte; `--lynis` spustí i lynis, `AUDITOR=login` zkontroluje
   auditora). Spouštěj ho na začátku a na konci každého úkolu.
 - Příkazy: `/spust-ukol <cíl>`, `/uzavri-ukol`, `/kontrola`.
