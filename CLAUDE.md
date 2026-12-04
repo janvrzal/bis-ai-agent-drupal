@@ -40,7 +40,8 @@ Dostaneš úkol na úrovni cíle (např. „zprovozni HTTPS s certifikátem a ov
    tajemství, jde o nevratnou změnu (mazání dat, DB drop, reinstalace) nebo úkol není jasný.
 
 ## Pořadí úkolů (priority)
-Pokud zadání úkolu není jednoznačné, nebo se uživatel ptá, co dál, drž se tohoto pořadí. Hotové položky
+Pokud zadání úkolu není jednoznačné, nebo se uživatel ptá, co dál, drž se tohoto pořadí. Stav úkolů
+a připravené prompty jsou v `ukoly.md`. Hotové položky
 ověř přes `./kontrola.sh`.
 1. **Inventura serveru + etckeeper:** zjisti stav (jen čtení), pak nainstaluj `etckeeper`, aby byly zaznamenané všechny další změny.
 2. **Minimum pro kontrolu před auditem.** Termín je **do 12. týdne, podle rozvrhu ing. Pavlíčka 7. 12. 14:15**

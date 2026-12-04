@@ -24,7 +24,7 @@ Konfigurace zajišťuje:
 git clone https://github.com/janvrzal/bis-ai-agent-drupal.git bis && cd bis
 cp CLAUDE.local.md.example CLAUDE.local.md   # vyplň svůj server
 cp lokalni.env.example lokalni.env           # HOST a SSH_ALIAS pro kontrola.sh
-mkdir -p agent-log config-backup && cp sablony/denik.md sablony/naklady.md agent-log/ && cp sablony/priloha-ai-agent.md .
+mkdir -p agent-log config-backup && cp sablony/denik.md sablony/naklady.md agent-log/ && cp sablony/priloha-ai-agent.md sablony/ukoly.md .
 ```
 Do `~/.ssh/config` přidej alias serveru, doporučeně se sdíleným spojením:
 ```

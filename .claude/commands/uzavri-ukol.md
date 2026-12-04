@@ -15,7 +15,8 @@ Uzavři úkol, na kterém jsi v této session pracoval:
    co se nepovedlo, které kroky jsi opakoval a co musel udělat uživatel ručně. Verzi Claude Code zjisti
    z `agent-log/sessions.jsonl`, model z kontextu session. Čas spočítej z prvního a posledního záznamu této session
    v `agent-log/commands.jsonl`.
-4. **Příloha:** přidej řádek do tabulky (b) v `priloha-ai-agent.md`.
+4. **Příloha a seznam úkolů:** přidej řádek do tabulky (b) v `priloha-ai-agent.md`. V `ukoly.md` odškrtni
+   odpovídající úkol (`- [x] … – hotovo YYYY-MM-DD (session <prvních 8 znaků>)`), při částečném výsledku připiš, co zbývá.
 5. **Náklady:** požádej uživatele, ať napíše `/cost` (nebo `/usage`) a pošle výsledek. Pak přidej řádek do
    `agent-log/naklady.md`. Náklady neodhaduj.
 6. **Konfigurace agenta:** pokud jsi během úkolu narazil na chybu, které by šlo předejít úpravou CLAUDE.md,
