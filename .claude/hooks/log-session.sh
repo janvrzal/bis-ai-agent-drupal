@@ -4,6 +4,8 @@
 DIR="${CLAUDE_PROJECT_DIR:-$(pwd)}/agent-log"
 mkdir -p "$DIR/transcripts"
 INPUT=$(cat)
+# Meta sessions se nelogují (viz log-tool.sh).
+grep -qxF "$(echo "$INPUT" | jq -r .session_id)" "$DIR/vynechane-sessions.txt" 2>/dev/null && exit 0
 VERSION=$(claude --version 2>/dev/null | head -1)
 # Verze konfigurace agenta = aktuální commit tohoto repozitáře (+ příznak neuložených změn).
 ROOT="${CLAUDE_PROJECT_DIR:-$(pwd)}"

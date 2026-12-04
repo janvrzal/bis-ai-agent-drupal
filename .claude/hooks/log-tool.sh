@@ -3,7 +3,12 @@
 # (časová značka, session, nástroj, vstup, zkrácený výstup). Hesla se maskují.
 DIR="${CLAUDE_PROJECT_DIR:-$(pwd)}/agent-log"
 mkdir -p "$DIR"
-jq -c '{
+INPUT=$(cat)
+# Meta sessions (úpravy konfigurace agenta, ne práce na serveru) se nelogují:
+# jejich session_id je v agent-log/vynechane-sessions.txt (jedno na řádek).
+SID=$(echo "$INPUT" | jq -r .session_id)
+grep -qxF "$SID" "$DIR/vynechane-sessions.txt" 2>/dev/null && exit 0
+echo "$INPUT" | jq -c '{
   ts: (now | strftime("%Y-%m-%dT%H:%M:%SZ")),
   session: .session_id,
   tool: .tool_name,
