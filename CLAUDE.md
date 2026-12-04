@@ -46,8 +46,8 @@ Pokud zadání úkolu není jednoznačné, nebo se uživatel ptá, co dál, drž
 a připravené prompty jsou v `ukoly.md`. Hotové položky
 ověř přes `./kontrola.sh`.
 1. **Inventura serveru + etckeeper:** zjisti stav (jen čtení), pak nainstaluj `etckeeper`, aby byly zaznamenané všechny další změny.
-2. **Minimum pro kontrolu před auditem.** Termín je **do 12. týdne, podle rozvrhu ing. Pavlíčka 7. 12. 14:15**
-   (přesný termín je v odevzdávárně v InSIS):
+2. **Minimum pro kontrolu před auditem** (zadání: do 12. týdne; přesné termíny protokolů podle odevzdáren
+   v InSIS jsou v `CLAUDE.local.md`):
    a) aktualizace systému, Apache + HTTPS (Let's Encrypt) + přesměrování z 80 na 443,
    b) `slapd` + `ldap-utils` (base `dc=vse,dc=cz`), ověřit `ldapsearch`,
    c) MariaDB + PHP-FPM + instalace Drupalu (stačí funkční základ),

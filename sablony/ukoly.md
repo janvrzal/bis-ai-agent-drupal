@@ -3,6 +3,8 @@
 Každý úkol pouštěj v nové session a na konci zavolej `/uzavri-ukol`, který ho tady odškrtne.
 Co chybí, ukáže kdykoli `/kontrola`. Pořadí odpovídá prioritám v `CLAUDE.md`.
 
+**Termíny:** předběžný protokol … · protokol auditora … · závěrečný … (doplň z odevzdáren v InSIS)
+
 ## Do kontroly před auditem (12. týden)
 - [ ] 1. `/spust-ukol Inventura serveru a instalace etckeeper`
 - [ ] 2. `/spust-ukol Aktualizace systému, Apache s HTTPS (Let's Encrypt) a přesměrování z http na https`
