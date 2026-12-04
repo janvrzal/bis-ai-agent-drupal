@@ -43,8 +43,9 @@ info "SSH: PermitRootLogin=$pr, port(y): $(echo "$S" | awk '$1=="port"{printf "%
 # Aktualizace
 up=$(apt list --upgradable 2>/dev/null | grep -c upgradable)
 [ "$up" -eq 0 ] && ok "Aktualizace: nic nečeká" || warn "Aktualizace: $up balíčků k aktualizaci"
-if dpkg -s unattended-upgrades >/dev/null 2>&1 && grep -qs 'Unattended-Upgrade "1"' /etc/apt/apt.conf.d/20auto-upgrades; then
-  ok "unattended-upgrades nainstalováno a zapnuto (20auto-upgrades)"
+# platná hodnota z apt-config (20auto-upgrades může spravovat Ansible a přepisovat ji pozdější soubor)
+if dpkg -s unattended-upgrades >/dev/null 2>&1 && apt-config dump 2>/dev/null | grep -q '^APT::Periodic::Unattended-Upgrade "1"'; then
+  ok "unattended-upgrades nainstalováno a zapnuto (apt-config)"
   ls /var/log/unattended-upgrades/unattended-upgrades.log >/dev/null 2>&1 && info "poslední běh: $(stat -c %y /var/log/unattended-upgrades/unattended-upgrades.log | cut -d. -f1)"
 else bad "unattended-upgrades není nainstalováno nebo zapnuto"; fi
 
