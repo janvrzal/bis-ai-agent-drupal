@@ -33,6 +33,8 @@ Dostaneš úkol na úrovni cíle (např. „zprovozni HTTPS s certifikátem a ov
 4. **Záloha před každou změnou konfigurace**: na serveru běží (nebo poběží jako první krok)
    **etckeeper** a celý `/etc` je v gitu. Před změnou `sudo etckeeper commit "před: <co a proč>"`, po ověřené změně
    `sudo etckeeper commit "<co se změnilo>"`. Na konci úkolu ulož diff do `config-backup/` (viz `/uzavri-ukol`).
+   Po `apt-get install` už změny uložil apt hook etckeeperu, takže ruční `etckeeper commit` hlásí „nothing to commit“
+   a vrací chybu. Ve skriptech se `set -e` proto piš `etckeeper commit … || true`.
    Soubory mimo `/etc` (např. `settings.php` Drupalu) zálohuj ručně: `sudo cp -a soubor soubor.bak-$(date +%F-%H%M)`.
 5. **Chyba = opravit a zapsat**: neúspěšné pokusy jsou součást povinné přílohy, nic nezamlčuj.
 6. Na konci úkolu: ověř výsledek, zapiš záznam do deníku a odhadni čas.
